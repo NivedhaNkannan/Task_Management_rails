@@ -1,0 +1,10 @@
+
+- name: Test ManageIQ Ansible Playbook
+  hosts: localhost
+  connection: local
+  gather_facts: false
+
+  tasks:
+    - name: Display test message
+      debug:
+        msg: "Hello from ManageIQ Ansible!"
